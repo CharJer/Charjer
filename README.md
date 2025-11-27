@@ -1,6 +1,6 @@
 ## About
 
-<iframe src="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=3541567" style='border:none;'></iframe>
+<img src="https://tryhackme-badges.s3.amazonaws.com/Carlomagno.png" alt="Your Image Badge" />
 
 <!--
 **CharJer/Charjer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
